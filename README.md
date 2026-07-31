@@ -1,4 +1,4 @@
-# 🌸🌸 Iris Flower Classification | Machine Learning with Logistic Regression
+# 🌸 Iris Flower Classification | Machine Learning with Logistic Regression
 
 A beginner-friendly Machine Learning project that classifies Iris flowers into three different species based on their sepal and petal measurements using the Logistic Regression algorithm.
 
